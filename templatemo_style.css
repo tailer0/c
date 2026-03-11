@@ -316,3 +316,10 @@ p {
     padding: 15px;
     margin-top: 20px;
 }
+
+/* Style so 2 cua A */
+.a-text-highlight {
+    font-weight: bold;
+    text-decoration: underline;
+    letter-spacing: 2px;
+}
