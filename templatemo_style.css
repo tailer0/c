@@ -309,30 +309,10 @@ p {
 }
 /* end of footer */
 
-/* === Bat dau style cua nhanh A === */
-.a-custom-box {
-    background-color: #ff0000;
-    color: #ffffff;
-    padding: 15px;
-    margin-top: 20px;
-}
-
-/* Style so 2 cua A */
-.a-text-highlight {
-    font-weight: bold;
-    text-decoration: underline;
-    letter-spacing: 2px;
-}
-/* Style so 3 cua A */
-.a-button-primary {
-    border: 2px solid pink;
-    border-radius: 5px;
-    cursor: pointer;
-}
-
-/* Style so 4 cua A */
-.a-footer-extra {
-    text-align: center;
-    line-height: 2em;
-    opacity: 0.8;
+/* *** Bat dau style cua nhanh B *** */
+.b-custom-box {
+    background-color: #0000ff;
+    color: #cccccc;
+    padding: 25px;
+    margin-bottom: 10px;
 }
