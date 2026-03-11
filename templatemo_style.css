@@ -308,3 +308,11 @@ p {
 	text-align: left;
 }
 /* end of footer */
+
+/* === Bat dau style cua nhanh A === */
+.a-custom-box {
+    background-color: #ff0000;
+    color: #ffffff;
+    padding: 15px;
+    margin-top: 20px;
+}
