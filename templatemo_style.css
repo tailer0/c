@@ -329,3 +329,10 @@ p {
     border-radius: 5px;
     cursor: pointer;
 }
+
+/* Style so 4 cua A */
+.a-footer-extra {
+    text-align: center;
+    line-height: 2em;
+    opacity: 0.8;
+}
